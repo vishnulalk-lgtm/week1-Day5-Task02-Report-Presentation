@@ -37,3 +37,10 @@ jupyter nbconvert --to html notebooks/employee_analysis.ipynb --output-dir=repor
 - Five visualisations
 - Summary of findings
 - HTML report
+
+## Task 02 - Employee Analysis Report
+
+- Employee analysis notebook
+- Five visualisations
+- Summary of findings
+- HTML report
